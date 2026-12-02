@@ -23,7 +23,7 @@ export function Hero() {
           Un espace pour souffler.
         </h1>
         <p className="mt-5 max-w-xl text-[1.0625rem] text-ink/80 sm:text-lg">
-          Des séances individuelles en visio, flexibles et sans jugement, pour un soutien ponctuel ou un accompagnement dans la durée.
+          Des séances individuelles en visio de 45 minutes, même en soirée et le week-end, pour un soutien ponctuel ou un accompagnement suivi, quand vous en avez besoin.
         </p>
         <div className="mt-7 flex flex-wrap gap-3">
           <CtaLink>Prendre rendez-vous</CtaLink>
