@@ -16,10 +16,8 @@ export function About() {
             Une thérapie qui s&apos;adapte à vous, pas l&apos;inverse.
           </h2>
           <div className="mt-5 space-y-4 text-ink/85">
-            <p>Je suis Doriane Zoko, <strong>psychologue clinicienne</strong>. Je vous reçois en <strong>visioconférence</strong>, où que vous soyez.</p>
-            <p>Mon approche est <strong>intégrative à dominante TCC</strong>, avec une attention particulière portée à la <strong>dimension interculturelle</strong>.</p>
-            <p>Je ne viens pas avec des réponses toutes faites. Je vous accompagne pour que vous trouviez les vôtres. Mon rôle ? Créer <strong>un espace sûr, sans jugement</strong>, où vous pouvez poser les choses telles que vous les ressentez.</p>
-            <p>Pour moi, la démarche thérapeutique est avant tout une <strong>collaboration</strong>: c&apos;est dans cette alliance que le changement devient possible.</p>
+            <p>Je suis Doriane Zoko, psychologue clinicienne. Je vous reçois en visioconférence, où que vous soyez. Mon approche est intégrative à dominante TCC, avec une attention particulière portée à la dimension interculturelle. Je ne viens pas avec des réponses toutes faites. Je vous accompagne pour que vous trouviez les vôtres. Mon rôle ? Créer un espace sûr, sans jugement, où vous pouvez poser les choses telles que vous les ressentez.</p>
+            <p>Pour moi, la démarche thérapeutique est avant tout une collaboration: c&apos;est dans cette alliance que le changement devient possible.</p>
           </div>
           <a href={QARE_URL} className="group/cta mt-5 inline-flex items-center gap-2 text-sm font-semibold text-brown">
             Chaque personne est unique, et mon accompagnement l&apos;est aussi. <ArrowIcon />

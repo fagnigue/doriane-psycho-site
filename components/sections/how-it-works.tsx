@@ -35,7 +35,7 @@ export function HowItWorks() {
               ))}
             </ol>
             <p className="mt-6 rounded-lg bg-rose/30 p-4 text-sm text-ink/85">
-              L’objectif est simplement que vous vous sentiez en confiance avant d’aller plus loin.
+              L’objectif est que vous repartiez avec un peu plus de clarté sur ce que vous traversez et sur ce dont vous avez besoin, que nous poursuivions ensemble ou non.
             </p>
             <Image src="/Psychologist-cuate.svg" alt="Illustration psychologue" width={400} height={400} className="mt-6 w-full max-w-xs mx-auto" />
           </Card.Content>
