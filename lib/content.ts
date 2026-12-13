@@ -11,11 +11,11 @@ export const nav = [
 ] as const;
 
 export const concerns = [
-  { icon: "wave", title: "Submergé(e) par le stress ou l'anxiété", text: "Les crises d'angoisses, les inquiétudes et les ruminations ont tendance à envahir le quotidien et transformer un geste routinier en une épreuve. Ensemble, identifions des stratégies concrètes pour retrouver davantage d’apaisement." },
-  { icon: "people", title: "À bout dans votre famille, votre couple ou au travail", text: "Lorsqu'une séparation, un deuil, des conflits ou un burn-out (ou épuisement professionnel) surviennent, tous les repères sont bousculés. Un accompagnement peut vous aider à prendre du recul et à retrouver des ressources pour avancer plus sereinement." },
-  { icon: "spark", title: "En perte de confiance en vous", text: "Le regard des autres, la comparaison ou encore la peur de mal faire peuvent progressivement fragiliser votre confiance en soi ainsi que votre estime de soi. Nous chercherons ensemble à comprendre ce qui nourrit ces doutes pour vous permettre de retrouver une image de vous plus juste et plus sereine." },
-  { icon: "heart", title: "Débordé(e) par vos émotions", text: "Vos émotions sont parfois si intenses qu’elles vous submergent ou influencent négativement vos réactions, vos relations et vos décisions ? Lorsque tout devient difficile à contenir, il peut être utile de prendre un temps pour comprendre ce qui se joue." },
-  { icon: "globe", title: "Tiraillé entre différentes références culturelles", text: "Quitter son pays, s'adapter à un nouveau mode de vie, subir des discriminations ou du racisme ordinaire, composer avec des systèmes culturels parfois opposés, y compris au sein de son couple: ces expériences pèsent. Et non, ce n'est pas « dans votre tête »." },
+  { icon: "wave", title: "Stress et anxiété", text: "Les inquiétudes, les ruminations ou les crises d’angoisse prennent trop de place." },
+  { icon: "people", title: "Difficultés relationnelles ou professionnelles", text: "Une séparation, un deuil, des conflits ou un épuisement bouleversent vos repères." },
+  { icon: "spark", title: "Manque de confiance", text: "Le regard des autres ou la peur de mal faire vous empêchent d’avancer sereinement." },
+  { icon: "heart", title: "Émotions envahissantes", text: "Vos émotions sont parfois difficiles à comprendre ou à traverser." },
+  { icon: "globe", title: "Entre plusieurs cultures", text: "L’adaptation, les discriminations ou des références culturelles différentes peuvent peser sur votre quotidien." },
 ] as const;
 
 export const principles = [

@@ -7,6 +7,9 @@ export function Footer() {
         <div>
           <p className="text-base font-semibold text-ink">Doriane Zoko</p>
           <p>Psychologue clinicienne</p>
+          <a href="mailto:doriane.zoko.psy@gmail.com" className="transition-colors hover:text-brown">
+            doriane.zoko.psy@gmail.com
+          </a>
           <p className="mt-2 text-xs">N° RPPS {RPPS} · Consultations via Qare</p>
         </div>
         <nav aria-label="Pied de page" className="flex flex-wrap gap-x-5 gap-y-2">

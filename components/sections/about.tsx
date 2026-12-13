@@ -17,7 +17,8 @@ export function About() {
           </h2>
           <div className="mt-5 space-y-4 text-ink/85">
             <p>Je suis Doriane Zoko, <strong>psychologue clinicienne</strong>. Je vous reçois en <strong>visioconférence</strong>, où que vous soyez.</p>
-            <p>Mon approche est <strong>intégrative à dominante TCC</strong>, avec une attention particulière portée aux <strong>éléments culturels</strong> : j&apos;adapte mes outils à votre réalité plutôt que d&apos;appliquer un protocole standard. Je ne viens pas avec des réponses toutes faites. Je vous accompagne pour que vous trouviez les vôtres. Mon rôle ? Créer un espace sûr, sans jugement, où vous pouvez poser les choses telles que vous les ressentez. Pour moi, la démarche thérapeutique est avant tout une collaboration : c&apos;est dans cette alliance que le changement devient possible.</p>
+            <p>Mon approche est <strong>intégrative à dominante TCC</strong> : j&apos;associe différents outils, notamment issus des thérapies cognitives et comportementales, pour vous aider à mieux comprendre vos pensées, vos émotions et vos comportements.</p>
+            <p>Je les adapte à votre histoire, à votre réalité et à vos <strong>références culturelles</strong>. Ensemble, dans un espace sans jugement, nous cherchons des pistes qui vous correspondent.</p>
           </div>
           <a href={QARE_URL} className="group/cta mt-5 inline-flex items-center gap-2 text-sm font-semibold text-brown">
             Chaque personne est unique, et mon accompagnement l&apos;est aussi. <ArrowIcon />
