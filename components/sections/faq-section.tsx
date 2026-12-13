@@ -39,11 +39,11 @@ export function FaqSection() {
                 </Accordion.Item>
               ))}
             </Accordion>
-            <Card className="relative isolate mt-4 overflow-hidden rounded-[2rem] bg-teal-deep px-6 py-6 text-center text-white">
+            <Card className="relative isolate mt-4 overflow-hidden rounded-md bg-teal-deep px-6 py-6 text-center text-white">
               <div aria-hidden="true" className="absolute -right-16 -top-16 -z-10 size-64 animate-drift rounded-full bg-aqua/25 blur-3xl" />
               <div aria-hidden="true" className="absolute -bottom-20 -left-10 -z-10 size-64 animate-drift rounded-full bg-rose/25 blur-3xl [animation-delay:-8s]" />
               <p className="text-sm text-white/90">
-                Si vous avez encore des doutes, vous pouvez me contacter pour poser vos questions, je me ferai un plaisir de vous répondre.
+                Si vous avez encore des doutes, vous pouvez me contacter par mail, je me ferai un plaisir de vous répondre.
               </p>
             </Card>
           </div>
