@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
 import { Button } from "@heroui/react";
 import { nav } from "@/lib/content";
 import { CtaLink } from "@/components/ui/cta-link";
@@ -15,7 +14,6 @@ export function Header() {
     <header className="sticky top-0 z-50 border-b border-teal/15 bg-ivory/75 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-5 lg:px-8">
         <a href="#accueil" onClick={close} className="flex min-w-0 items-center gap-2 leading-tight">
-          <Image src="/logo.jpg" alt="Logo Doriane Zoko" width={40} height={40} className="shrink-0 rounded-full" />
           <div className="flex min-w-0 flex-col whitespace-nowrap">
             <span className="text-base font-semibold text-brown">Doriane Zoko</span>
             <span className="text-xs text-ink/70">Psychologue clinicienne</span>
@@ -61,7 +59,7 @@ export function Header() {
         <ul className="flex flex-col">
           {nav.map((item) => (
             <li key={item.href}>
-              <a href={item.href} onClick={close} className="block rounded-2xl px-4 py-3 text-base text-ink hover:bg-rose/30">
+              <a href={item.href} onClick={close} className="block rounded-md px-4 py-3 text-base text-ink hover:bg-rose/30">
                 {item.label}
               </a>
             </li>

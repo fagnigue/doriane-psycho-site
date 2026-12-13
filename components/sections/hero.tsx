@@ -23,7 +23,7 @@ export function Hero() {
           Un espace pour souffler.
         </h1>
         <p className="mt-5 max-w-xl text-[1.0625rem] text-ink/80 sm:text-lg">
-          Des séances individuelles en visio de 45 minutes, même en soirée et le week-end, pour un soutien ponctuel ou un accompagnement suivi, quand vous en avez besoin.
+          Des séances individuelles en visio de 45 minutes, en soirée et même le week-end, pour un soutien ponctuel ou un suivi, quand vous en avez besoin.
         </p>
         <div className="mt-7 flex flex-wrap gap-3">
           <CtaLink>Prendre rendez-vous</CtaLink>
@@ -33,7 +33,7 @@ export function Hero() {
         <p className="mt-1 text-xs text-ink/60">N° RPPS {RPPS} · via la plateforme sécurisée Qare</p>
       </div>
 
-      <div className="relative mx-auto w-full max-w-sm lg:col-span-5 lg:max-w-none">
+      <div className="relative mx-auto w-full max-w-sm lg:col-span-5 lg:w-[min(calc(100%-8px),calc(80svh-7.2rem))] lg:max-w-none">
         <PortraitFrame className="aspect-4/5 w-full" />
         {floatingWords.map((w) => (
           <Chip key={w.label} className={`absolute animate-float bg-white/85 text-base font-semibold text-brown shadow-md backdrop-blur ${w.position}`} variant="secondary">

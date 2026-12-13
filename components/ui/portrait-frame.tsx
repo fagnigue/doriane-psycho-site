@@ -3,7 +3,7 @@ import { PORTRAIT_SRC } from "@/lib/content";
 
 export function PortraitFrame({ className = "" }: { className?: string }) {
   return (
-    <div className={`relative overflow-hidden rounded-[2.5rem] border border-white/70 bg-aqua/30 shadow-[0_20px_50px_rgb(38_51_47/0.10)] ${className}`}>
+    <div className={`relative overflow-hidden rounded-md border border-white/70 bg-aqua/30 shadow-[0_20px_50px_rgb(38_51_47/0.10)] ${className}`}>
       {PORTRAIT_SRC ? (
         <Image
           src={PORTRAIT_SRC}

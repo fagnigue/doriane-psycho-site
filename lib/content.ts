@@ -11,11 +11,11 @@ export const nav = [
 ] as const;
 
 export const concerns = [
-  { icon: "wave", title: "Stress ou anxiété", text: "Vous vous sentez souvent sous pression, envahi·e par vos pensées ou en difficulté pour retrouver votre calme." },
-  { icon: "people", title: "Famille, couple ou travail", text: "Une relation, un changement ou une situation professionnelle prend beaucoup de place dans votre quotidien." },
-  { icon: "spark", title: "Confiance en soi", text: "Vous doutez de vous, vous vous comparez beaucoup ou avez du mal à prendre votre place." },
-  { icon: "heart", title: "Émotions", text: "Vous traversez une période où vos émotions semblent difficiles à comprendre, à accueillir ou à exprimer." },
-  { icon: "wave", title: "Tiraillé entre différentes références culturelles", text: "Quitter son pays, s'adapter à un nouveau mode de vie, subir des discriminations ou du racisme ordinaire, composer avec des systèmes culturels parfois opposés, y compris au sein de son couple: ces expériences pèsent. Et non, ce n'est pas « dans votre tête »." },
+  { icon: "wave", title: "Submergé(e) par le stress ou l'anxiété", text: "Les crises d'angoisses, les inquiétudes et les ruminations ont tendance à envahir le quotidien et transformer un geste routinier en une épreuve. Ensemble, identifions des stratégies concrètes pour retrouver davantage d’apaisement." },
+  { icon: "people", title: "À bout dans votre famille, votre couple ou au travail", text: "Lorsqu'une séparation, un deuil, des conflits ou un burn-out (ou épuisement professionnel) surviennent, tous les repères sont bousculés. Un accompagnement peut vous aider à prendre du recul et à retrouver des ressources pour avancer plus sereinement." },
+  { icon: "spark", title: "En perte de confiance en vous", text: "Le regard des autres, la comparaison ou encore la peur de mal faire peuvent progressivement fragiliser votre confiance en soi ainsi que votre estime de soi. Nous chercherons ensemble à comprendre ce qui nourrit ces doutes pour vous permettre de retrouver une image de vous plus juste et plus sereine." },
+  { icon: "heart", title: "Débordé(e) par vos émotions", text: "Vos émotions sont parfois si intenses qu’elles vous submergent ou influencent négativement vos réactions, vos relations et vos décisions ? Lorsque tout devient difficile à contenir, il peut être utile de prendre un temps pour comprendre ce qui se joue." },
+  { icon: "globe", title: "Tiraillé entre différentes références culturelles", text: "Quitter son pays, s'adapter à un nouveau mode de vie, subir des discriminations ou du racisme ordinaire, composer avec des systèmes culturels parfois opposés, y compris au sein de son couple: ces expériences pèsent. Et non, ce n'est pas « dans votre tête »." },
 ] as const;
 
 export const principles = [
@@ -33,17 +33,17 @@ export const steps = [
 ] as const;
 
 export const consultationFacts = [
-  { icon: "clock", title: "45 min", text: "Durée approximative" },
-  { icon: "camera", title: "En visio", text: "Téléphone, ordinateur ou tablette" },
-  { icon: "lock", title: "Confidentiel", text: "Un cadre professionnel et sécurisé" },
+  { icon: "clock", title: "Environ 45 min" },
+  { icon: "camera", title: "En visio, sur téléphone, tablette ou ordinateur" },
+  { icon: "lock", title: "Individuel et confidentiel" },
 ] as const;
 
 export const faqs = [
-  { q: "Comment savoir si j’ai besoin de consulter ?", a: "Il n’est pas toujours évident de savoir si le moment est venu de consulter un psychologue. Vous n’avez pas besoin d’avoir une difficulté précise, ni de vous sentir ‘suffisamment’ mal, pour prendre rendez-vous avec moi. Le simple sentiment que quelque chose ne va plus comme avant, que vous vous sentez bloqué.e, épuisé.e ou que vous avez du mal à avancer est une raison suffisante pour demander un accompagnement psychologique. Si vous hésitez encore, vous pouvez simplement me contacter pour m’expliquer ce qui vous amène." },
-  { q: "Et si je ne sais pas quoi dire durant la séance ?", a: "Non. Vous n’avez rien à préparer et il n’est pas nécessaire de savoir précisément par où commencer. Nous pouvons prendre le temps de faire le point ensemble." },
-  { q: "À quelle fréquence faut-il consulter ?", a: "Le rythme se construit ensemble selon votre situation, vos besoins et ce qui vous convient. Il peut évoluer au fil de l’accompagnement." },
-  { q: "Les consultations sont-elles confidentielles ?", a: "Oui. Les échanges s’inscrivent dans un cadre confidentiel et professionnel. La visioconférence se déroule via la plateforme sécurisée Qare." },
-  { q: "Les consultations peuvent-elles être remboursées ?", a: "Psychologue diplômée et officiellement enregistrée (mon numéro RPPS figure sur les justificatifs), mes séances peuvent être remboursées si votre contrat le prévoit. Renseignez-vous auprès de votre mutuelle pour connaître ses modalités." },
+  { q: "Comment savoir si j’ai besoin de consulter ?", a: "Il n’est pas toujours évident de savoir si le moment est venu de consulter un psychologue. Vous n’avez pas besoin d’avoir une difficulté précise, ni de vous sentir ‘suffisamment’ mal, pour prendre rendez-vous avec moi. Le simple sentiment que quelque chose ne va plus comme avant, que vous vous sentez bloqué.e, épuisé.e ou que vous avez du mal à avancer est une raison suffisante pour demander un accompagnement psychologique. Si vous hésitez encore, vous pouvez simplement me contacter pour m’expliquer ce qui vous amène. Le premier échange permet de faire le point sur votre situation, vos attentes et votre demande, et de voir si mon approche et ma façon de travailler peuvent vous correspondre." },
+  { q: "Et si je ne sais pas quoi dire durant la séance ?", a: "Il n’y a pas de \"bonne\" ou de \"mauvaise\" façon de s’exprimer en séance. Les silences, les hésitations ou les idées qui s’emmêlent font partie du processus. Vous n’avez pas besoin de trouver les bons mots ni de savoir par où commencer : je suis là pour vous aider à mettre des mots sur ce que vous ressentez et traversez, pas pour évaluer votre façon de vous exprimer." },
+  { q: "À quelle fréquence faut-il consulter ?", a: "Il n'y a pas de rythme imposé : nous définissons ensemble la fréquence la plus adaptée à votre situation et à vos besoins. La fréquence des séances évolue ensuite avec vous : selon les changements dans votre vie, vos besoins du moment, et la progression du travail thérapeutique lui-même. Chaque travail thérapeutique entamé ensemble a une fin. Mon rôle est de vous accompagner jusqu'à ce que vous ayez les outils pour continuer le chemin sans moi." },
+  { q: "Les consultations sont-elles confidentielles ?", a: "Oui. Les consultations sont confidentielles et les échanges tenus au sein de l'espace thérapeutique restent privés, dans le respect du cadre professionnel et déontologique. En tant que psychologue, je suis tenue au secret professionnel : ce que vous partagez en séance n’a pas vocation à sortir de l'espace thérapeutique sans votre accord. Certaines situations prévues par la loi peuvent toutefois constituer des exceptions au secret professionnel." },
+  { q: "Les consultations peuvent-elles être remboursées ?", a: "Certaines mutuelles remboursent les séances de psychologie. Psychologue diplômée et officiellement enregistrée (mon numéro RPPS figure sur les justificatifs), mes séances peuvent être remboursées si votre contrat le prévoit. Renseignez-vous auprès de votre mutuelle pour connaître ses modalités." },
 ] as const;
 
 export const testimonials = [

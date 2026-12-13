@@ -474,7 +474,7 @@ import { PORTRAIT_SRC } from "@/lib/content";
 
 export function PortraitFrame({ className = "" }: { className?: string }) {
   return (
-    <div className={`relative overflow-hidden rounded-[2.5rem] border border-white/70 bg-aqua/30 shadow-[0_20px_50px_rgb(38_51_47/0.10)] ${className}`}>
+    <div className={`relative overflow-hidden rounded-md border border-white/70 bg-aqua/30 shadow-[0_20px_50px_rgb(38_51_47/0.10)] ${className}`}>
       {PORTRAIT_SRC ? (
         <Image
           src={PORTRAIT_SRC}
@@ -572,7 +572,7 @@ export function Header() {
         <ul className="flex flex-col">
           {nav.map((item) => (
             <li key={item.href}>
-              <a href={item.href} onClick={close} className="block rounded-2xl px-4 py-3 text-base text-ink hover:bg-teal/10">
+              <a href={item.href} onClick={close} className="block rounded-md px-4 py-3 text-base text-ink hover:bg-teal/10">
                 {item.label}
               </a>
             </li>
@@ -753,7 +753,7 @@ export function Concerns() {
           <li key={c.title} className={`min-w-[82%] snap-center sm:min-w-[60%] md:min-w-0 ${layout[i]}`}>
             <Card className="surface group h-full rounded-3xl p-6 transition duration-300 hover:-translate-y-1 hover:-rotate-1 hover:border-teal/40">
               <Card.Header>
-                <span className="mb-4 inline-flex size-11 items-center justify-center rounded-2xl bg-aqua/35 text-teal-deep transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-6">
+                <span className="mb-4 inline-flex size-11 items-center justify-center rounded-md bg-aqua/35 text-teal-deep transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-6">
                   <ConcernIcon name={c.icon} />
                 </span>
                 <Card.Title className="text-xl font-semibold">{c.title}</Card.Title>
@@ -909,7 +909,7 @@ export function HowItWorks() {
                 </li>
               ))}
             </ol>
-            <p className="mt-6 rounded-2xl bg-aqua/25 p-4 text-sm text-ink/85">
+            <p className="mt-6 rounded-md bg-aqua/25 p-4 text-sm text-ink/85">
               L’objectif est simplement que vous vous sentiez en confiance avant d’aller plus loin.
             </p>
           </Card.Content>
