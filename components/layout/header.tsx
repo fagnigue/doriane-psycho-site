@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { Button } from "@heroui/react";
+import Link from "next/link";
 import { nav } from "@/lib/content";
 import { CtaLink } from "@/components/ui/cta-link";
 import { MenuIcon } from "@/components/ui/icons";
@@ -13,12 +14,12 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-teal/15 bg-ivory/75 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-5 lg:px-8">
-        <a href="#accueil" onClick={close} className="flex min-w-0 items-center gap-2 leading-tight">
+        <Link href="/#accueil" onClick={close} className="flex min-w-0 items-center gap-2 leading-tight">
           <div className="flex min-w-0 flex-col whitespace-nowrap">
             <span className="text-base font-semibold text-brown">Doriane Zoko</span>
             <span className="text-xs text-ink/70">Psychologue clinicienne</span>
           </div>
-        </a>
+        </Link>
 
         <nav aria-label="Navigation principale" className="hidden items-center gap-1 lg:flex">
           {nav.map((item) => (

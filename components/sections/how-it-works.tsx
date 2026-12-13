@@ -36,11 +36,11 @@ export function HowItWorks() {
           <CtaLink>Prendre rendez-vous</CtaLink>
         </div>
         
-        <Card className="surface rounded-md p-6 lg:col-span-7">
-          <Card.Header>
-            <Card.Title className="text-xl font-semibold">Comment se passe la première séance ?</Card.Title>
-          </Card.Header>
-          <Card.Content>
+        <div className="rounded-md p-6 lg:col-span-7">
+          <div>
+            <h3 className="text-xl font-semibold">Comment se passe la première séance ?</h3>
+          </div>
+          <div>
             <ol className="mt-2 grid gap-4 sm:grid-cols-2">
               {steps.map((s, i) => (
                 <li key={s.title} className="flex gap-3">
@@ -54,12 +54,9 @@ export function HowItWorks() {
                 </li>
               ))}
             </ol>
-            <p className="mt-6 rounded-lg bg-rose/30 p-4 text-sm text-ink/85">
-              « L’objectif est que vous repartiez avec un peu plus de clarté sur ce que vous traversez et sur ce dont vous avez besoin, que nous poursuivions ensemble ou non. »
-            </p>
             <Image src="/Psychologist-cuate.svg" alt="Illustration psychologue" width={400} height={400} className="mt-6 w-full max-w-xs mx-auto" />
-          </Card.Content>
-        </Card>
+          </div>
+        </div>
       </div>
     </section>
   );

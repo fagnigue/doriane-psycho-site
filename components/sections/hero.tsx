@@ -19,9 +19,9 @@ export function Hero() {
 
       <div className="lg:col-span-7">
         <p className="eyebrow">Psychologue clinicienne en ligne · TCC &amp; approche interculturelle</p>
-        <h1 className="mt-4 text-4xl font-semibold leading-[1.08] tracking-tight text-ink sm:text-5xl lg:text-[3.5rem]">
+        <span className="mt-4 text-2xl font-semibold leading-[1.08] tracking-tight text-ink sm:text-3xl lg:text-[3.5rem]">
           Un espace pour souffler.
-        </h1>
+        </span>
         <p className="mt-5 max-w-xl text-[1.0625rem] text-ink/80 sm:text-lg">
           Des séances individuelles en visio de 45 minutes, en soirée et même le week-end, pour un soutien ponctuel ou un suivi, quand vous en avez besoin.
         </p>
@@ -29,18 +29,17 @@ export function Hero() {
           <CtaLink>Prendre rendez-vous</CtaLink>
           <CtaLink href="#qui-suis-je" variant="secondary">Découvrir mon approche</CtaLink>
         </div>
-        <p className="mt-8 text-sm text-ink/75">Consultations individuelles · 45 min · en visioconférence</p>
-        <p className="mt-1 text-xs text-ink/60">N° RPPS {RPPS} · via la plateforme sécurisée Qare</p>
+        <p className="mt-8 text-xs text-ink/60">N° RPPS {RPPS} · via la plateforme sécurisée Qare</p>
       </div>
 
       <div className="relative mx-auto w-full max-w-sm lg:col-span-5 lg:w-[min(calc(100%-8px),calc(80svh-7.2rem))] lg:max-w-none">
         <PortraitFrame className="aspect-4/5 w-full" />
-        {floatingWords.map((w) => (
+        {/* {floatingWords.map((w) => (
           <Chip key={w.label} className={`absolute animate-float bg-white/85 text-base font-semibold text-brown shadow-md backdrop-blur ${w.position}`} variant="secondary">
             <span aria-hidden="true" className="mr-1 inline-block size-2 rounded-full bg-rose" />
             {w.label}
           </Chip>
-        ))}
+        ))} */}
       </div>
     </section>
   );

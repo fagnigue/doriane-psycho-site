@@ -14,11 +14,11 @@ export function Concerns() {
       <ul className="mt-10 flex flex-wrap justify-center gap-4">
         {concerns.map((c) => (
           <li key={c.title} className="w-full sm:w-[calc((100%-1rem)/2)] lg:w-[calc((100%-2rem)/3)]">
-            <Card className="surface h-full rounded-md p-6 transition duration-300 hover:border-teal/40">
+            <Card className="surface h-full rounded-md p-4 transition duration-300 hover:border-teal/40">
               <Card.Header>
-                <Card.Title className="flex items-start gap-3 text-xl font-semibold">
+                <Card.Title className="flex items-start gap-3 text-lg font-semibold">
                   <ConcernIcon name={c.icon} className="size-8 shrink-0 text-brown" />
-                  <span className="min-w-0 break-words">{c.title}</span>
+                  <span className="min-w-0 wrap-break-word">{c.title}</span>
                 </Card.Title>
                 <Card.Description className="mt-2 text-base text-ink/75">{c.text}</Card.Description>
               </Card.Header>

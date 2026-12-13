@@ -42,7 +42,7 @@ export function TestimonialCarousel({ items }: { items: readonly string[] }) {
         {items.map((q, i) => (
           <li key={q} role="group" aria-roledescription="slide" aria-label={`${i + 1} sur ${items.length}`} className="flex w-full shrink-0 snap-center items-center justify-center px-4 sm:px-10">
             <figure>
-              <blockquote className="text-center text-lg leading-relaxed text-brown sm:text-xl">{q}</blockquote>
+              <blockquote className="text-center text-md leading-relaxed text-brown sm:text-lg">{q}</blockquote>
             </figure>
           </li>
         ))}

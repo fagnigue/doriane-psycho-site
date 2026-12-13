@@ -23,11 +23,6 @@ export function Footer() {
           </a>
         </nav>
       </div>
-      <ul className="mt-8 flex flex-wrap gap-x-5 gap-y-1 border-t border-teal/15 pt-5 text-xs text-ink/60">
-        {legalLinks.map((label) => (
-          <li key={label}>{label}</li>
-        ))}
-      </ul>
     </footer>
   );
 }
